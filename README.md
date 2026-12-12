@@ -1,4 +1,4 @@
-# Akatsuki (后端)
+# Akatsuki
 
 > "从今日起，我们便是晓。"
 
