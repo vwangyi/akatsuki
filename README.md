@@ -4,6 +4,8 @@
 
 `akatsuki` 是 `onepiece` 前端项目的后端核心服务。
 
+Akatsuki（读音/əˈkɑːt.suː.ki/）源自于火影忍者的晓组织。
+
 ## 🚀 模块说明
 
 - **akatsuki-chakra**: 核心查克拉模块，提供全局基础能力与工具支持。
